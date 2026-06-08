@@ -23,6 +23,7 @@ Explore all my DevOps articles and learning journey on Medium.
 
 ## Challenge Articles
 
+## Linux:
 | Day | Challenge | Article |
 |-----|------------|---------|
 | 1 | Linux User Setup with Non-Interactive Shell. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-1-linux-user-setup-with-non-interactive-shell-b0af6d17c8d6) |
@@ -45,6 +46,11 @@ Explore all my DevOps articles and learning journey on Medium.
 | 18 | Configure LAMP server. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-18-configure-lamp-server-5006f83b237e) |
 | 19 | Install and Configure Web Application. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-19-install-and-configure-web-application-cc80656957d3) |
 | 20 | Configure Nginx + PHP-FPM Using Unix Sock. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-20-configure-nginx-php-fpm-using-unix-sock-d23c3baaec21) |
+
+
+## Git:
+| Day | Challenge | Article |
+|-----|------------|---------|
 | 21 | Set Up Git Repository on Storage Server. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-21-set-up-git-repository-on-storage-server-8f9305cc2a44) |
 | 22 | Clone Git Repository on Storage Server. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-22-clone-git-repository-on-storage-server-3c47bdd69ef4) |
 | 23 | Fork a Git Repository. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-23-fork-a-git-repository-0770627af246) |
@@ -59,6 +65,11 @@ Explore all my DevOps articles and learning journey on Medium.
 | 32 | Git rebase. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-32-git-rebase-6dc8dd76d022) |
 | 33 | Resolve Git Merge Conflicts. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-33-resolve-git-merge-conflicts-ec8023b946f3) |
 | 34 | Git Hook. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-34-git-hook-1803f52b3083) |
+
+
+## Docker:
+| Day | Challenge | Article |
+|-----|------------|---------|
 | 35 | Install Docker Packages and Start Docker Service. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-35-install-docker-packages-and-start-docker-service-9188b2a475d0) |
 | 36 | Deploy Nginx Container on Application Server. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-36-deploy-nginx-container-on-application-server-1cc157eb1d8a) |
 | 37 | Copy File to Docker Container. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-37-copy-file-to-docker-container-52822b845975) |
@@ -72,6 +83,11 @@ Explore all my DevOps articles and learning journey on Medium.
 | 45 | Resolve Dockerfile Issues. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-45-resolve-dockerfile-issues-833c5d1985bf) |
 | 46 | Deploy an App on Docker Containers. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-46-deploy-an-app-on-docker-containers-f79bda214409) |
 | 47 | Docker Python App. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-47-docker-python-app-2535798ce7cc) |
+
+
+## Kubernetes:
+| Day | Challenge | Article |
+|-----|------------|---------|
 | 48 | Deploy Pods in Kubernetes Cluster. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-48-deploy-pods-in-kubernetes-cluster-cc0ab09b3699) |
 | 49 | Deploy Applications with Kubernetes Deployments. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-49-deploy-applications-with-kubernetes-deployments-6b850e5561f5) |
 | 50 | Set Resource Limits in Kubernetes Pods. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-50-set-resource-limits-in-kubernetes-pods-9545028b1b33) |
@@ -92,6 +108,11 @@ Explore all my DevOps articles and learning journey on Medium.
 | 65 | Deploy Redis Deployment on Kubernetes. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-65-deploy-redis-deployment-on-kubernetes-4300d55ceedd) |
 | 66 | Deploy MySQL on Kubernetes. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-66-deploy-mysql-on-kubernetes-3b3c3b560472) |
 | 67 | Deploy Guest Book App on Kubernetes. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-67-deploy-guest-book-app-on-kubernetes-9adb11b2b892) |
+
+
+## Jenkins:
+| Day | Challenge | Article |
+|-----|------------|---------|
 | 68 | Set Up Jenkins Server. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-68-set-up-jenkins-server-04fff0a0227f) |
 | 69 | Install Jenkins Plugins. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-69-install-jenkins-plugins-4c831bd535c0) |
 | 70 | Configure Jenkins User Access. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-70-configure-jenkins-user-access-dc1404362e8b) |
@@ -106,6 +127,11 @@ Explore all my DevOps articles and learning journey on Medium.
 | 79 | Jenkins Deployment Job. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-79-jenkins-deployment-job-40a120c896a5) |
 | 80 | Jenkins Chained Builds. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-80-jenkins-chained-builds-f9aeeb755d79) |
 | 81 | Jenkins Multistage Pipeline. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-81-jenkins-multistage-pipeline-16f4bee22299) |
+
+
+## Ansible:
+| Day | Challenge | Article |
+|-----|------------|---------|
 | 82 | Create Ansible Inventory for App Server Testing. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-82-create-ansible-inventory-for-app-server-testing-b220d3b2858f) |
 | 83 | Troubleshoot and Create Ansible Playbook. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-83-troubleshoot-and-create-ansible-playbook-8ecc59c83209) |
 | 84 | Copy Data to App Servers using Ansible. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-84-copy-data-to-app-servers-using-ansible-7e53f7543235) |
@@ -118,6 +144,11 @@ Explore all my DevOps articles and learning journey on Medium.
 | 91 | Ansible Lineinfile Module. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-91-ansible-lineinfile-module-ea71cfe9b3a8) |
 | 92 | Managing Jinja2 Templates Using Ansible. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-92-managing-jinja2-templates-using-ansible-a7c8e24ab8b4) |
 | 93 | Using Ansible Conditionals. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-93-using-ansible-conditionals-8ef8a0ff2a72) |
+
+
+## Terraform:
+| Day | Challenge | Article |
+|-----|------------|---------|
 | 94 | Create VPC Using Terraform. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-94-create-vpc-using-terraform-0aa228bf184e) |
 | 95 | Create Security Group Using Terraform. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-95-create-security-group-using-terraform-d9cabd2f8f3e) |
 | 96 | Create EC2 Instance Using Terraform. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-96-create-ec2-instance-using-terraform-31e7a861f662) |
