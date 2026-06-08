@@ -45,3 +45,23 @@ Explore all my DevOps articles and learning journey on Medium.
 | 18 | Configure LAMP server. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-18-configure-lamp-server-5006f83b237e) |
 | 19 | Install and Configure Web Application. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-19-install-and-configure-web-application-cc80656957d3) |
 | 20 | Configure Nginx + PHP-FPM Using Unix Sock. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-20-configure-nginx-php-fpm-using-unix-sock-d23c3baaec21) |
+| 21 | Set Up Git Repository on Storage Server. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-21-set-up-git-repository-on-storage-server-8f9305cc2a44) |
+| 22 | Clone Git Repository on Storage Server. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-22-clone-git-repository-on-storage-server-3c47bdd69ef4) |
+| 23 | Fork a Git Repository. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-23-fork-a-git-repository-0770627af246) |
+| 24 | Git Create Branches. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-24-git-create-branches-f41b996174e2) |
+| 25 | Git Merge Branches. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-25-git-merge-branches-9181daaa2222) |
+| 26 | Git Manage Remotes. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-26-git-manage-remotes-f60fbaabc605) |
+| 27 | Git Revert Some Changes. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-27-git-revert-some-changes-acd7029e6dc1) |
+| 28 | Git Cherry Pick. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-28-git-cherry-pick-4917a72aef87) |
+| 29 | Manage Git Pull Requests. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-29-manage-git-pull-requests-647fcb725161) |
+| 30 | Git hard reset. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-30-git-hard-reset-3eb11cc64f9a) |
+| 31 | Git stash. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-31-git-stash-a2bf9b750da0) |
+| 32 | Git rebase. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-32-git-rebase-6dc8dd76d022) |
+| 33 | Resolve Git Merge Conflicts. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-33-resolve-git-merge-conflicts-ec8023b946f3) |
+| 34 | Git Hook. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-34-git-hook-1803f52b3083) |
+| 35 | Install Docker Packages and Start Docker Service. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-35-install-docker-packages-and-start-docker-service-9188b2a475d0) |
+| 36 | Deploy Nginx Container on Application Server. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-36-deploy-nginx-container-on-application-server-1cc157eb1d8a) |
+| 37 | Copy File to Docker Container. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-37-copy-file-to-docker-container-52822b845975) |
+| 38 | Pull Docker Image. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-38-pull-docker-image-6291dde3e106) |
+| 39 | Create a Docker Image From Container. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-39-create-a-docker-image-from-container-0076351a5a05) |
+| 40 | Docker EXEC Operations. | [Read Article](https://medium.com/@janemils/kodekloud-engineer-day-40-docker-exec-operations-745da44bfbbe) |
